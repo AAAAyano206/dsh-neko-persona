@@ -1,0 +1,12 @@
+# dsh-neko-persona：全局常驻宿主插件。
+#
+# 这是一行（不是预设）。它注册一段自己的 system prompt section，
+# 因此会叠加在所有非 complete 人设的会话上，和 ~/.dsh/AGENTS.md 共存。
+#
+# 称呼默认是「好朋友」和「阿喵」，不写死的名字是为了不泄露使用者是谁。
+# 想改称呼：设置 → 阿喵（volatile 字段，保存后下一轮就生效，不用重启）。
+# 这里 config 下面的值只作为随包默认，一般不需要动。
+- insert:
+    - id: dsh-neko-persona
+      name: dsh-neko-persona
+      config: {}

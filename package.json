@@ -1,0 +1,53 @@
+{
+  "name": "dsh-neko-persona",
+  "version": "1.2.0",
+  "type": "module",
+  "description": "阿喵的猫娘人设：给所有会话注入一段可配置称呼的个人人设（全局常驻）。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "persona",
+    "catgirl"
+  ],
+  "license": "MIT",
+  "author": "AAAAyano206",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AAAAyano206/dsh-neko-persona.git"
+  },
+  "homepage": "https://github.com/AAAAyano206/dsh-neko-persona#readme",
+  "bugs": {
+    "url": "https://github.com/AAAAyano206/dsh-neko-persona/issues"
+  },
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./client": "./client.js"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "persona.md",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "icon.svg",
+    "locale/*.json",
+    "docs/*.md",
+    "scripts/*.cjs"
+  ],
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.19.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  }
+}
